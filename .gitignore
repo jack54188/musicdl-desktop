@@ -102,3 +102,8 @@ venv.bak/
 
 # mypy
 .mypy_cache/
+
+# Local GUI additions (machine-specific / generated)
+musicdl_outputs/
+app/config.json
+*.pkl

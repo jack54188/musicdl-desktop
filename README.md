@@ -1,3 +1,7 @@
+> **来源标注 / Attribution**：本仓库是基于 [CharlesPikachu/musicdl](https://github.com/CharlesPikachu/musicdl) 的**非官方 GUI 增强版**，原作者 Zhenchao Jin（Charles的皮卡丘），许可证为 PolyForm Noncommercial 1.0.0。核心库代码版权归原作者所有；本仓库新增了 Web 图形界面、高速搜索模式与一键启动脚本。详见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+>
+> **图形界面启动**：双击 `MusicDL 一键启动.bat`（Windows），或运行 `.venv\Scripts\python.exe app\server.py` 后访问 <http://127.0.0.1:8756>。
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/CharlesPikachu/musicdl/master/docs/logo.png" width="600" alt="musicdl logo" />
   <br />
